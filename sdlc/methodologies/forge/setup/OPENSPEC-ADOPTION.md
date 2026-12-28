@@ -9,6 +9,8 @@ learning_level: reference
 
 Guide for consuming repositories that **opt in** to the [Epic execution profile](../EPIC-EXECUTION-PROFILE.md): Charge lists **Epics**, OpenSpec acceptance defines **L3** scope, and agents decompose **runs** inside the Epic — not WBS Task Charge rows. Core Forge **keeps** Ore → Ingot → **Forge Spark** → Charge on teams that do not adopt this overlay.
 
+**OpenSpec** is the **Epic acceptance pack** for the ForgeSDLC overlay: one change folder per ready Epic, Lite observable SHALLs, non-binding `tasks.md`. It is not Charge, not Assay, and not a deploy button.
+
 ## Prerequisites
 
 - Node.js 18+ and a global package manager (`npm`, `pnpm`, `yarn`, or `bun`)
@@ -99,7 +101,7 @@ Documented for roadmap alignment; **do not** block Epic L3 adoption on these:
 | Follow-on | Status | Notes |
 |-----------|--------|-------|
 | **Graphiti MCP** + knowledge graph | Future | Optional long-horizon memory; not required for OpenSpec Epic flow |
-| **Spec Flow board** (Lenses Plan + Today Epic grouping) | Shipped | Seven-column derived lens on WBS + OpenSpec + Charge — [`../SPEC-FLOW-BOARD.md`](../SPEC-FLOW-BOARD.md); Charge remains a view, not a second SoT |
+| **Spec Flow board** (Lenses Plan + Today Epic grouping) | Shipped | Seven-column derived lens on WBS + OpenSpec + Charge — [`../SPEC-FLOW-BOARD.md`](../SPEC-FLOW-BOARD.md); Charge remains a view, not a second SoT; **dual wiki on the go** keeps local handbook HTML fresh during Specify/Ready |
 | **LevelDB / Lenses `/api/today-charge`** | Future | Program scope excludes unless operator expands |
 
 ## Related

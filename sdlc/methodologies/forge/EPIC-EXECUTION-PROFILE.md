@@ -19,6 +19,8 @@ last_reviewed: '2026-08-21'
 
 The **Epic execution profile** is an **opt-in overlay** on core Forge for teams that delegate **L3 use-case slices** to agents under **OpenSpec** acceptance. Humans **Charge** and specify **Epics** (intent + observable acceptance); agents execute **L1–L2 work inside** a Charged Epic as **runs**, not as Charge-visible WBS Task rows.
 
+**OpenSpec in ForgeSDLC (executive capsule):** OpenSpec is how teams on this profile write **agent-ready acceptance** — not a second methodology or a replacement for Spark. Blueprints defines the framework; OpenSpec supplies the **acceptance contract** for a ready Epic (Lite SHALLs + scenarios). It does not Charge work, Assay a Product Spark, or deploy environments. **Archive ≠ Released.** Lenses Studio is the operator lens for Specify through Archive on Epic-profile repos; public handbooks explain the method.
+
 > **Dual profile.** Core Forge **keeps** Ore → Ingot → **Forge Spark** → Charge (**Sparks**). Under the Epic execution profile, Charge lists **Epics** instead of Sparks. Spark is **not** removed from Forge — teams choose one delivery profile (or run both on different repos). Every retargeted doc says **under the Epic execution profile** when describing Epic-specific behavior.
 
 **When to adopt:** A team is ready when most committed delivery is **agent-executed L3 slices** with **reviewable diffs**, **one primary repo** per Epic, and **OpenSpec** acceptance criteria the Assay gate can test.
@@ -35,6 +37,7 @@ An Epic is **ready to Charge** only when it passes the **size gate**:
 | **Testable SHALLs** | Capability spec → at least one observable **SHALL** / **MUST** → ≥1 **Given / When / Then** scenario — **not** implementation SHALLs (no file or class names in acceptance) |
 | **One primary repo** | Execution and review stay in **one** primary repository; cross-repo work triggers **L4.2 stop-and-ask** (below) |
 | **Reviewable diff** | Expected outcome fits a **single PR or merge request** a human can review in one sitting |
+| **Dual wiki (local)** | **dual wiki** on the go: declared `## Dual wiki` surfaces on the OpenSpec proposal have **fresh local handbook HTML** — overlay `wiki_stale` blocks Specify→Ready until loopback refresh; **not** Firebase publish ([`SPEC-FLOW-BOARD.md`](SPEC-FLOW-BOARD.md#dual-wiki-documentation)) |
 
 Epics that fail the gate stay in refinement (OpenSpec draft, scope split, or human L4 planning) — **do not Charge** until the gate passes.
 
