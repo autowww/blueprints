@@ -19,6 +19,8 @@ last_reviewed: '2026-08-21'
 
 The **Epic execution profile** is an **opt-in overlay** on core Forge for teams that delegate **L3 use-case slices** to agents under **OpenSpec** acceptance. Humans **Charge** and specify **Epics** (intent + observable acceptance); agents execute **L1–L2 work inside** a Charged Epic as **runs**, not as Charge-visible WBS Task rows.
 
+**OpenSpec in ForgeSDLC (executive capsule):** OpenSpec is how teams on this profile write **agent-ready acceptance** — not a second methodology or a replacement for Spark. Blueprints defines the framework; OpenSpec supplies the **acceptance contract** for a ready Epic (Lite SHALLs + scenarios). It does not Charge work, Assay a Product Spark, or deploy environments. **Archive ≠ Released.** Lenses Studio is the operator lens for Specify through Archive on Epic-profile repos; public handbooks explain the method.
+
 > **Dual profile.** Core Forge **keeps** Ore → Ingot → **Forge Spark** → Charge (**Sparks**). Under the Epic execution profile, Charge lists **Epics** instead of Sparks. Spark is **not** removed from Forge — teams choose one delivery profile (or run both on different repos). Every retargeted doc says **under the Epic execution profile** when describing Epic-specific behavior.
 
 **When to adopt:** A team is ready when most committed delivery is **agent-executed L3 slices** with **reviewable diffs**, **one primary repo** per Epic, and **OpenSpec** acceptance criteria the Assay gate can test.

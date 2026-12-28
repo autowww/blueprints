@@ -9,6 +9,8 @@ learning_level: reference
 
 Guide for consuming repositories that **opt in** to the [Epic execution profile](../EPIC-EXECUTION-PROFILE.md): Charge lists **Epics**, OpenSpec acceptance defines **L3** scope, and agents decompose **runs** inside the Epic — not WBS Task Charge rows. Core Forge **keeps** Ore → Ingot → **Forge Spark** → Charge on teams that do not adopt this overlay.
 
+**OpenSpec** is the **Epic acceptance pack** for the ForgeSDLC overlay: one change folder per ready Epic, Lite observable SHALLs, non-binding `tasks.md`. It is not Charge, not Assay, and not a deploy button.
+
 ## Prerequisites
 
 - Node.js 18+ and a global package manager (`npm`, `pnpm`, `yarn`, or `bun`)
